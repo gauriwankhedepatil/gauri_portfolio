@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gauri Wankhede | Full Stack Developer</title>
+    <meta name="description" content="Portfolio of Gauri Wankhede, a Computer Engineering undergraduate and Java Full Stack Developer.">
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">GW.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero fade-in">
+        <div class="hero-content">
+            <p class="greeting">Hi, my name is</p>
+            <h1 class="name">Gauri Wankhede.</h1>
+            <h2 class="title">I build robust software solutions.</h2>
+            <p class="summary">
+                I'm a Computer Engineering undergraduate and Java Full-Stack Developer specializing in building scalable web applications and IoT integrations. Passionate about solving complex problems through clean, efficient code.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#" class="btn btn-outline" download>Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section fade-in">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Hello! I'm Gauri, a highly motivated Computer Engineering student at PCET's Pimpri Chinchwad College of Engineering and Research, maintaining an outstanding CGPA of 9.79. My journey in tech started with a deep curiosity about how software interacts with hardware, which led me to explore both web development and IoT.</p>
+                <p>I specialize in <strong>Java full-stack development</strong>, but my experience spans across Python, JavaScript, and various databases. Whether I'm building a responsive user interface, designing a secure backend architecture, or integrating sensors into a smart agriculture platform, I strive for excellence and scalable design.</p>
+                <div class="education-card glass-panel">
+                    <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                    <div class="edu-item">
+                        <h4>B.E. in Computer Engineering</h4>
+                        <p>PCET's PCCOER (2024 - 2027) | CGPA: 9.79/10</p>
+                    </div>
+                    <div class="edu-item">
+                        <h4>Diploma in Computer Engineering</h4>
+                        <p>Government Polytechnic Yavatmal (2021 - 2024) | 93.63%</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image-placeholder">
+                <!-- Replace with an actual image -->
+                <div class="image-wrapper">
+                    <img src="https://ui-avatars.com/api/?name=Gauri+Wankhede&size=300&background=0d1117&color=6366f1" alt="Gauri Wankhede">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section fade-in">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category glass-panel">
+                <h3><i class="fas fa-code"></i> Languages</h3>
+                <ul>
+                    <li>Java</li>
+                    <li>Python</li>
+                    <li>JavaScript (ES6+)</li>
+                    <li>C++</li>
+                    <li>HTML5 & CSS3</li>
+                    <li>PHP</li>
+                </ul>
+            </div>
+            <div class="skill-category glass-panel">
+                <h3><i class="fas fa-cubes"></i> Frameworks</h3>
+                <ul>
+                    <li>Spring Boot</li>
+                    <li>Django</li>
+                    <li>Bootstrap</li>
+                    <li>NumPy & Pandas</li>
+                </ul>
+            </div>
+            <div class="skill-category glass-panel">
+                <h3><i class="fas fa-database"></i> Databases</h3>
+                <ul>
+                    <li>MySQL</li>
+                    <li>MongoDB</li>
+                    <li>Oracle</li>
+                </ul>
+            </div>
+            <div class="skill-category glass-panel">
+                <h3><i class="fas fa-tools"></i> Tools & Cloud</h3>
+                <ul>
+                    <li>Git & GitHub</li>
+                    <li>AWS Cloud</li>
+                    <li>Android Studio</li>
+                    <li>Arduino IDE</li>
+                    <li>Apache Tomcat</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section fade-in">
+        <h2 class="section-title">Featured Projects</h2>
+        
+        <!-- Project Filter -->
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="iot">IoT</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="java">Java/Backend</button>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card glass-panel" data-category="web iot">
+                <div class="project-content">
+                    <div class="project-header">
+                        <i class="far fa-folder-open folder-icon"></i>
+                        <div class="project-links">
+                            <a href="#" aria-label="GitHub Link"><i class="fab fa-github"></i></a>
+                            <a href="#" aria-label="External Link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">AgroTech Sensor Platform</h3>
+                    <p class="project-desc">
+                        A smart agriculture platform utilizing IoT sensors to monitor soil moisture and provide real-time care recommendations to farmers. Implemented secure role-based access control and scalable APIs.
+                    </p>
+                    <ul class="project-tech">
+                        <li>JavaScript</li>
+                        <li>PHP</li>
+                        <li>IoT Sensors</li>
+                        <li>MySQL</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card glass-panel" data-category="web">
+                <div class="project-content">
+                    <div class="project-header">
+                        <i class="far fa-folder-open folder-icon"></i>
+                        <div class="project-links">
+                            <a href="#" aria-label="GitHub Link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">FarmConnect</h3>
+                    <p class="project-desc">
+                        A location-based dynamic platform bridging the gap between farmers and agricultural laborers. Integrated routing APIs and real-time distance calculations to optimize workforce discovery.
+                    </p>
+                    <ul class="project-tech">
+                        <li>JavaScript</li>
+                        <li>PHP</li>
+                        <li>XAMPP</li>
+                        <li>Routing APIs</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Add more project cards as needed -->
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience section fade-in">
+        <h2 class="section-title">Professional Experience</h2>
+        <div class="timeline">
+            <div class="timeline-item glass-panel">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">Jun 2023 - Jul 2023</span>
+                    <h3>Software Engineering Intern</h3>
+                    <h4>Symphonix IT Services LLP, Yavatmal</h4>
+                    <p>
+                        Developed responsive UI components for a commercial interior design web application. 
+                        Collaborated closely with the design team to ensure seamless UI flow and implemented robust data handling protocols.
+                    </p>
+                </div>
+            </div>
+            <div class="timeline-item glass-panel">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">Jun 2023 - Jul 2023</span>
+                    <h3>IoT & Automation Intern</h3>
+                    <h4>Shrifal Pvt. Ltd., Yavatmal</h4>
+                    <p>
+                        Researched and integrated over 25 specialized IoT sensors. Contributed to the development of smart home environments and automated office systems, enhancing energy efficiency and security.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications section fade-in">
+        <h2 class="section-title">Certifications</h2>
+        <div class="cert-tags">
+            <span class="cert-tag"><i class="fas fa-award"></i> AWS Cloud Practitioner Essentials</span>
+            <span class="cert-tag"><i class="fas fa-award"></i> MongoDB Certification</span>
+            <span class="cert-tag"><i class="fas fa-award"></i> Database Programming with SQL</span>
+            <span class="cert-tag"><i class="fas fa-award"></i> Advance CPP</span>
+            <span class="cert-tag"><i class="fas fa-award"></i> Java Certified</span>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section fade-in">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-desc">
+            I'm currently looking for new opportunities and internships. Whether you have a question, a project idea, or just want to say hi, I'll try my best to get back to you!
+        </p>
+        <a href="mailto:gauri20085@gmail.com" class="btn btn-primary">Say Hello</a>
+        
+        <div class="social-links">
+            <a href="mailto:gauri20085@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        </div>
+    </section>
+
+    <footer>
+        <p>Designed & Built by Gauri Wankhede &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
